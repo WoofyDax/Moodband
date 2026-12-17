@@ -25,6 +25,8 @@ The design has been through five stages: idea, architecture draft, breadboard pr
 
 ![v1 breadboard wiring](versions/v1-breadboard/wiring-diagram-2024-12-06.png)
 
+<p align="center"><img src="images/bench-prototype.jpg" width="380"><br><sub>The real v1 bench prototype: electrodes on the hand, breadboard wiring, round display.</sub></p>
+
 ## Contents
 
 | Folder | What |
