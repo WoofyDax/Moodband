@@ -1,0 +1,13 @@
+Qty,Designators,Value,Footprint,Part
+1,U1,MCX N947 (NPU MCU),BGA-64 (mock),NXP MCXN947
+1,U2,ESP32-C3 module (BLE/Wi-Fi),module-16 (mock),Espressif ESP32-C3-MINI-1
+1,U3,MAX30102 PPG / SpO2,OLGA-14,Analog Devices MAX30102
+1,U4,MCP73831 LiPo charger,SOT-23-5,Microchip MCP73831T-2ACI/OT
+1,U5,TMP117 skin temperature,WSON-6 (mock),TI TMP117AIDRVR
+1,J1,USB-C receptacle,USB-C-12P (mock),GCT USB4125 or similar
+1,J2,Display FPC (GC9A01 + CST816S),FPC-12P-0.5,1.28in round touch LCD
+2,SW1 SW2,Tactile switch 3x2,SW-3x2,side button
+1,BT1,LiPo 30x17x4 pads,2-pad,30x17x4 1S LiPo
+1,M1,Haptic motor,2-pad,coin ERM/LRA
+2,E1 E2,Skin electrode (SS304 pad),dia 6 mm,stainless contact
+6,C1 C2 C3 C4 C5 C6,100 nF,0402,GRM155

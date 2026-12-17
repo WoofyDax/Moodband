@@ -1,0 +1,56 @@
+{
+ "accuracy_unseen_synthetic_people": 0.919,
+ "classes": [
+  "calm",
+  "happy",
+  "angry",
+  "afraid",
+  "sad"
+ ],
+ "confusion": [
+  [
+   1374,
+   72,
+   0,
+   0,
+   154
+  ],
+  [
+   53,
+   1535,
+   8,
+   0,
+   4
+  ],
+  [
+   0,
+   4,
+   1527,
+   69,
+   0
+  ],
+  [
+   0,
+   0,
+   128,
+   1472,
+   0
+  ],
+  [
+   153,
+   0,
+   0,
+   0,
+   1447
+  ]
+ ],
+ "features": [
+  "hr_bpm",
+  "rmssd_ms",
+  "resp_rpm",
+  "scl_us",
+  "scr_per_min",
+  "skin_temp_c",
+  "motion_g"
+ ]
+}
